@@ -1,0 +1,1 @@
+This page will be used to describe the application configuration properties.
