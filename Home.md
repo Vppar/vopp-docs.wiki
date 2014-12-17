@@ -1,5 +1,5 @@
 ## Glowing Backend
-This application will be used for the integration between external applications and Glowing-Catalog using REST APIs
+This application will be used for the integration between external applications and Glowing-Catalog using REST APIs.
 
 ### Environment Configuration
 It's necessary define NODE_ENV variable with values (dev, qa or prd) before start the application.
