@@ -54,6 +54,7 @@ PUT: [https://vopp.com.br/glowing-backend/api/v1/company/_id?token=3q199edf38943
 Request:
 {
     "name":"UNIDADE ITU",
+    "externalCompanyId":1234,
     "cnpj":"00111222000199", 
     "active":true
 }
