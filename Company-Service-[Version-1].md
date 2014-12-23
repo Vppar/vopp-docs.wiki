@@ -31,7 +31,20 @@ Request:
 ```
 ```javascript
 Response (HTTP 400):
-{"message":"Validation failed","name":"ValidationError","errors":{"cnpj":{"message":"CNPJ should have 14 characters.","name":"ValidatorError","path":"cnpj","type":"user defined","value":"123412341234224"}}}
+{
+    "message":"Validation failed",
+    "name":"ValidationError",
+    "errors":
+        {
+            "cnpj":{
+                 "message":"CNPJ should have 14 characters.",
+                 "name":"ValidatorError",
+                 "path":"cnpj",
+                 "type":"user defined",
+                 "value":"123412341234224"
+             }
+        }
+}
 ```
 
 ###Update###
