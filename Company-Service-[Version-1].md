@@ -20,6 +20,20 @@ Response (HTTP 201):
 }
 ```
 
+```javascript
+Request:
+{
+    "externalCompanyId":1234,
+    "name":"UNIDADE ITU",
+    "cnpj":"00111222000199",
+    "active":true
+}
+```
+```javascript
+Response (HTTP 400):
+{"message":"Validation failed","name":"ValidationError","errors":{"cnpj":{"message":"CNPJ should have 14 characters.","name":"ValidatorError","path":"cnpj","type":"user defined","value":"123412341234224"}}}
+```
+
 ###Update###
 PUT: [https://vopp.com.br/glowing-backend/api/v1/company/_id?token=3q199edf389437e47db28](https://vopp.com.br/glowing-backend/api/v1/company/_id?token=3q199edf389437e47db28)
 
