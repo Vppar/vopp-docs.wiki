@@ -6,7 +6,7 @@
 ### Filters applied to all APIs of Glowing Backend
 ```javascript
 GET BY ID: https://vopp.com.br/glowing-backend/api/v1/{service}/{serviceUUID}?token=d02ww5924aaa2fc2ab9e97757db28
-GET BY CHANGE DATE: https://vopp.com.br/glowing-backend/api/v1/{service}?token=d02ww5924aaa2fc2ab9e97757db28&changeDateTimeAfter=1355361803000
+GET BY CHANGE DATE: https://vopp.com.br/glowing-backend/api/v1/{service}?token=d02ww5924aaa2fc2ab9e97757db28&changeAfter=1355361803000
 GET ALL: https://vopp.com.br/glowing-backend/api/v1/{service}?token=d02ww5924aaa2fc2ab9e97757db28&start=1&end=100
 
 P.S.: The result is limited in 100 items.
