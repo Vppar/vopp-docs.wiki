@@ -1,4 +1,4 @@
-This service should be used to create, retrieve, update or delete a company.
+This service should be used to create, retrieve or update a company.
 
 ###Create###
 POST: [https://vopp.com.br/glowing-backend/api/v1/company?token=3q199edf389437e47db28](https://vopp.com.br/glowing-backend/api/v1/company?token=3q199edf389437e47db28)
@@ -59,16 +59,6 @@ Request:
     "active":true
 }
 ```
-```javascript
-Response (HTTP 200):
-{
-    "_id":"<_id>"
-}
-```
-
-###Delete###
-DELETE: [https://vopp.com.br/glowing-backend/api/v1/company/_id?token=3q199edf389437e47db28](https://vopp.com.br/glowing-backend/api/v1/company/_id?token=3q199edf389437e47db28)
-
 ```javascript
 Response (HTTP 200):
 {
