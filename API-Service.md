@@ -2,7 +2,6 @@
 * POST - Create a resoruce.
 * GET - Read a resource.
 * PUT - Update a resoruce (Do not work as PATCH).
-* DELETE - Delete a resource or return a consistency error.
 
 ### Filters applied to all APIs of Glowing Backend
 ```javascript
@@ -14,7 +13,7 @@ P.S.: The result is limited in 100 items.
 ```
 
 ### Return Messages (Successful)
-HTTP 200: GET, DELETE or UPDATE successfully executed.
+HTTP 200: GET, UPDATE successfully executed.
 
     E.g.: Resource successfully updated.
     {
@@ -36,12 +35,6 @@ HTTP 400, HTTP 401, HTTP 403, HTTP 412 or HTTP 500.
        "status":500,
        "message":"Something went wrong.",
        "error":"SyntaxError: Unexpected token."
-    }
-
-    E.g. 2: Error deleting resource
-    {
-       "status":412,
-       "message":"Resource 30bde840-5ada-11e4-a7e9-01000e000001 can not be removed."
     }
 
 ### Images Format of Glowing Backend
