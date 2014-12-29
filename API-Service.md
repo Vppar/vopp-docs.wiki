@@ -6,7 +6,7 @@
 ### Filters applied to all APIs of Glowing Backend
 ```javascript
 GET BY ID: https://www.vopp.com.br/glowing-backend/api/v1/{service}/{serviceUUID}?token=d02ww5924aaa2fc2ab9e97757db28
-GET BY CHANGE DATE: https://www.vopp.com.br/glowing-backend/api/v1/{service}?token=d02ww5924aaa2fc2ab9e97757db28&changeDateTimeAfter=31122011
+GET BY CHANGE DATE: https://www.vopp.com.br/glowing-backend/api/v1/{service}?token=d02ww5924aaa2fc2ab9e97757db28&changeDateTimeAfter=1355361803000
 GET ALL: https://www.vopp.com.br/glowing-backend/api/v1/{service}?token=d02ww5924aaa2fc2ab9e97757db28&start=1&end=100
 
 P.S.: The result is limited in 100 items.
@@ -41,9 +41,9 @@ HTTP 400, HTTP 401, HTTP 403, HTTP 412 or HTTP 500.
 Images should be sent in Base64 format.
 
 ### Data Time Format of Glowing Backend
-Images should be sent in DDMMYYYY HHMMSS format.
+Images should be sent in milliseconds format.
 
-    E.g.: "31/12/2014 23:59:10"
+    E.g.: "1355361803000"
 
 ### Resources Available/Unavailable
 Responses of GET Services will return with [active] field.
