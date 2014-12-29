@@ -5,9 +5,9 @@
 
 ### Filters applied to all APIs of Glowing Backend
 ```javascript
-GET BY ID: https://www.vopp.com.br/glowing-backend/api/v1/{service}/{serviceUUID}?token=d02ww5924aaa2fc2ab9e97757db28
-GET BY CHANGE DATE: https://www.vopp.com.br/glowing-backend/api/v1/{service}?token=d02ww5924aaa2fc2ab9e97757db28&changeDateTimeAfter=1355361803000
-GET ALL: https://www.vopp.com.br/glowing-backend/api/v1/{service}?token=d02ww5924aaa2fc2ab9e97757db28&start=1&end=100
+GET BY ID: https://vopp.com.br/glowing-backend/api/v1/{service}/{serviceUUID}?token=d02ww5924aaa2fc2ab9e97757db28
+GET BY CHANGE DATE: https://vopp.com.br/glowing-backend/api/v1/{service}?token=d02ww5924aaa2fc2ab9e97757db28&changeDateTimeAfter=1355361803000
+GET ALL: https://vopp.com.br/glowing-backend/api/v1/{service}?token=d02ww5924aaa2fc2ab9e97757db28&start=1&end=100
 
 P.S.: The result is limited in 100 items.
 ```
@@ -17,14 +17,14 @@ HTTP 200: GET, UPDATE successfully executed.
 
     E.g.: Resource successfully updated.
     {
-       "glowingResourceUUID":"40bde840-5ada-11e4-a7e9-01000e000002"
+       "glowingResourceUUID":"54a1cadbb3fa7c540b000004"
     }
 
 HTTP 201: Resource successfully created.
 
     E.g.: Resource successfully created
     {
-       "glowingResourceUUID":"40bde840-5ada-11e4-a7e9-01000e000002"
+       "glowingResourceUUID":"54a1cadbb3fa7c540b000004"
     }
 
 ### Return Messages (Error)
