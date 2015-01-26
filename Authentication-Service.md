@@ -1,6 +1,6 @@
 This service should be used to get an access token for the application.
 
-POST: [https://vopp.com.br/glowing-backend/api/v1/authentication](https://vopp.com.br/glowing-backend/api/v1/authentication)
+POST: [https://vopp.com.br/glowing-backend/api/authentication](https://vopp.com.br/glowing-backend/api/authentication)
 ```javascript
 Request: 
 {
