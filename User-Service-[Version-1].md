@@ -20,7 +20,7 @@ Response (HTTP 201):
     "id":"54c69859b929715017000001"
 }
 ```
-An e-mail with new password will be send to user.
+An e-mail with password will be send to user.
 
 ###Update###
 PUT: [https://vopp.com.br/vopp/api/v1/users/id?token=924aaa2fc2ab9e97757db28](https://vopp.com.br/vopp/api/v1/users/id?token=924aaa2fc2ab9e97757db28)
