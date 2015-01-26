@@ -5,7 +5,8 @@ POST: [https://vopp.com.br/glowing-backend/api/v1/authentication](https://vopp.c
 Request: 
 {
     "username":"eliana.silva",
-    "password":"W#*62ha"
+    "password":"W#*62ha",
+    "domain":"admin"
 }
 ```
 ```javascript
