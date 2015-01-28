@@ -7,7 +7,7 @@ POST: [https://vopp.com.br/vopp/api/v1/customer?token=2ww5924aaa2fc2ab9e97757db2
 Request:
 { 
    "customerName":"Valtanette de Paula",
-   "cnpj_or_cpf":"24512371397",   //CPF or CNPJ (Only numbers).
+   "cnpjOrCpf":"24512371397",   //CPF or CNPJ (Only numbers).
    "birthdate":"10/10/1980",
    "active":true,
    "addresses":[
@@ -74,7 +74,7 @@ PUT: [https://vopp.com.br/vopp/api/v1/customer/id?token=2ww5924aaa2fc2ab9e97757d
 Request:
 { 
    "customerName":"Valtanette de Paula",
-   "cnpj_or_cpf":"24512371397",   //CPF or CNPJ (Only numbers).
+   "cnpjOrCpf":"24512371397",   //CPF or CNPJ (Only numbers).
    "birthdate":"10/10/1980",
    "active":true,
    "addresses":[
@@ -152,7 +152,7 @@ Response (HTTP 200):
 [{ 
    "id":"54c7c4c5a4f6d23415000001",
    "customerName":"Valtanette de Paula",
-   "cnpj_or_cpf":"24512371397",   //CPF or CNPJ (Only numbers).
+   "cnpjOrCpf":"24512371397",   //CPF or CNPJ (Only numbers).
    "birthdate":"10/10/1980",
    "active":true,
    "addresses":[
