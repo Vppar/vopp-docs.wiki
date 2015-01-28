@@ -8,7 +8,7 @@ Request:
 { 
    "customerName":"Valtanette de Paula",
    "cnpjOrCpf":"24512371397",   //CPF or CNPJ (Only numbers).
-   "birthdate":"10/10/1980",
+   "birthdate":"10101980",
    "active":true,
    "addresses":[
       {
