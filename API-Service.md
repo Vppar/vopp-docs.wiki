@@ -74,8 +74,8 @@ To complete a full process with API Services you need to follow these steps exac
 ### Other Services
 **Vesion 1:**
 * [Users](User Service [Version 1])
-* [Company](Company Service [Version 1])
 * [Customer](Customer Service [Version 1])
 * [Product](Product Service [Version 1])
-* [Price Table](Price Table Service [Version 1])
-* [Product Price](Product Price Service [Version 1])
+* [Price Table](Price Table Service [Version 1])     // DEPRECATED
+* [Product Price](Product Price Service [Version 1]) // DEPRECATED
+* [Company](Company Service [Version 1])             // DEPRECATED
