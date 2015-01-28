@@ -38,11 +38,11 @@ Request:
    ],
    "emails":[
       {
-         "address":"joao.sila@bol.com.br",
+         "email":"joao.sila@bol.com.br",
          "main":true
       },
       {
-         "address":"joaosssl@gmail.com",
+         "email":"joaosssl@gmail.com",
          "main":false          //Define customer main email.
       }
    ],
@@ -105,11 +105,11 @@ Request:
    ],
    "emails":[
       {
-         "address":"joao.sila@bol.com.br",
+         "email":"joao.sila@bol.com.br",
          "main":true
       },
       {
-         "address":"joaosssl@gmail.com",
+         "email":"joaosssl@gmail.com",
          "main":false          //Define customer main email.
       }
    ],
@@ -183,11 +183,11 @@ Response (HTTP 200):
    ],
    "emails":[
       {
-         "address":"joao.sila@bol.com.br",
+         "email":"joao.sila@bol.com.br",
          "main":true
       },
       {
-         "address":"joaosssl@gmail.com",
+         "email":"joaosssl@gmail.com",
          "main":false          //Define customer main email.
       }
    ],
