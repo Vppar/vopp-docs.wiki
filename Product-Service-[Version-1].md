@@ -23,12 +23,12 @@ Request:
 ```javascript
 Response (HTTP 201):
 {
-     "id":"11ade840-5ada-11e4-a7e9-01000e000088"
+     "id":"54c7c4c5a4f6d23415000001"
 }
 ```
 
 ###Update###
-PUT: [https://vopp.com.br/vopp/api/v1/product/glowingProductUUID?token=4aaa2fc2ab9e97757db28](https://vopp.com.br/vopp/api/v1/product/glowingProductUUID?token=4aaa2fc2ab9e97757db28)
+PUT: [https://vopp.com.br/vopp/api/v1/product/id?token=4aaa2fc2ab9e97757db28](https://vopp.com.br/vopp/api/v1/product/id?token=4aaa2fc2ab9e97757db28)
 
 ```javascript
 Request:
