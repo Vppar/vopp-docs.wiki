@@ -10,7 +10,6 @@ Request:
 {  
     "username": "joao.silva@gmail.com",
     "role": "admin",                // You can define as admin, manager or seller.
-    "domain": "DOMINIO_DA_EMPRESA", // Define logical organization in database.
     "firstName": "Joao",
     "lastName": "Silva",
     "phone": "11988887777",
@@ -32,7 +31,6 @@ Request:
 {      
     "username": "joao.silva@gmail.com",
     "role": "admin",                // You can define as admin, manager or seller.
-    "domain": "DOMINIO_DA_EMPRESA", // Define logical organization in database.
     "firstName": "Joao",
     "lastName": "Silva",
     "phone": "11988887777",
@@ -64,7 +62,7 @@ Response (HTTP 200):
     "id":"54c69859b929715017000001",
     "username": "joao.silva@gmail.com",
     "role": "admin",                // You can define as admin, manager or seller.
-    "domain": "DOMINIO_DA_EMPRESA", // Define logical organization in database.
+    "domainName": "DOMINIO_DA_EMPRESA", // Define logical organization in database.
     "firstName": "Joao",
     "lastName": "Silva",
     "phone": "11988887777",
