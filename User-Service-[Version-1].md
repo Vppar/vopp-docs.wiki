@@ -1,5 +1,7 @@
 This service should be used to create, retrieve, update or delete users.
 
+P.S.: You must add executeForDomain parameter when you are sending a token of a ROOT user.
+
 ###Create###
 POST: [https://vopp.com.br/vopp/api/v1/users?token=924aaa2fc2ab9e97757db28](https://vopp.com.br/vopp/api/v1/users?token=924aaa2fc2ab9e97757db28)
 
