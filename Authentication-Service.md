@@ -6,7 +6,7 @@ Request:
 {
     "username":"eliana.silva",
     "password":"W#*62ha",
-    "domain":"DOMINIO_DO_CLIENTE"
+    "domainName":"DOMINIO_DO_CLIENTE"
 }
 ```
 ```javascript
