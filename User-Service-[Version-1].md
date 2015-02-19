@@ -14,6 +14,7 @@ Request:
     "lastName": "Silva",
     "phone": "11988887777",
     "active": true
+}
 ```
 ```javascript
 Response (HTTP 201):
