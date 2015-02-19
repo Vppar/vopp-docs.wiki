@@ -9,7 +9,7 @@ POST: [https://vopp.com.br/vopp/api/v1/users?token=924aaa2fc2ab9e97757db28](http
 Request:
 {  
     "username": "joao.silva@gmail.com",
-    "role": "admin",                // You can define as admin, manager or seller.
+    "role": "admin",                // You can define as admin or seller.
     "firstName": "Joao",
     "lastName": "Silva",
     "phone": "11988887777",
@@ -31,7 +31,7 @@ PUT: [https://vopp.com.br/vopp/api/v1/users/id?token=924aaa2fc2ab9e97757db28](ht
 Request:
 {      
     "username": "joao.silva@gmail.com",
-    "role": "admin",                // You can define as admin, manager or seller.
+    "role": "admin",                // You can define as admin or seller.
     "firstName": "Joao",
     "lastName": "Silva",
     "phone": "11988887777",
@@ -62,7 +62,7 @@ Response (HTTP 200):
 [{        
     "id":"54c69859b929715017000001",
     "username": "joao.silva@gmail.com",
-    "role": "admin",                // You can define as admin, manager or seller.
+    "role": "admin",                // You can define as admin or seller.
     "domainName": "DOMINIO_DA_EMPRESA", // Define logical organization in database.
     "firstName": "Joao",
     "lastName": "Silva",
