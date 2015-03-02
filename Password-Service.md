@@ -6,7 +6,7 @@ POST: [https://vopp.com.br/vopp/api/renewPassword](https://vopp.com.br/vopp/api/
 Request:
 {  
     "username": "joao.silva@gmail.com",
-    "domain":"MONDELEZ"
+    "domainName":"MONDELEZ"
 }
 ```
 ```javascript
