@@ -11,13 +11,13 @@ Request:
    "image":"/9j/4AAQSkZJRgABAQEAYABgAAD/4QBaRXhpZgAATU0AKgAAAAgABQMBAA",
    "title":"Biscoitos",
    "description":"Biscoito Bela Vitta",
-   "skus":{
-      "sku":"GDS3D23AA",
-      "image":"/9j/4AAQSkZJRgABAQEAYABgAAD/4QBaRXhpZgAATU0AKgAAAAgABQMBAA",
-      "option":"Canela",
-      "price":"33.50",
-      "active": true
-   }
+   "image":"1234",
+   "domainName":"",
+   "price":"3",
+   "sku":"1234",
+   "option":"1234",
+   "parentId":"54c69859b929715017000001",
+   "active":"true"
 }
 ```
 ```javascript
@@ -36,13 +36,13 @@ Request:
    "image":"/9j/4AAQSkZJRgABAQEAYABgAAD/4QBaRXhpZgAATU0AKgAAAAgABQMBAA",
    "title":"Biscoitos",
    "description":"Biscoito Bela Vitta",
-   "skus":{
-      "sku":"GDS3D23AA",
-      "image":"/9j/4AAQSkZJRgABAQEAYABgAAD/4QBaRXhpZgAATU0AKgAAAAgABQMBAA",
-      "option":"Canela",
-      "price":"33.50",
-      "active": true
-   }
+   "image":"1234",
+   "domainName":"",
+   "price":"3",
+   "sku":"1234",
+   "option":"1234",
+   "parentId":"54c69859b929715017000001",
+   "active":"true"
 }
 ```
 ```javascript
@@ -70,14 +70,14 @@ Response (HTTP 200):
    "image":"/9j/4AAQSkZJRgABAQEAYABgAAD/4QBaRXhpZgAATU0AKgAAAAgABQMBAA",
    "title":"Biscoitos",
    "description":"Biscoito Bela Vitta",
+   "image":"1234",
+   "domainName":"",
+   "price":"3",
+   "sku":"1234",
+   "option":"1234",
+   "parentId":"54c69859b929715017000001",
+   "active":"true"
    "createDateTime":"12/12/2014 22:10:00",
-   "changeDateTime":"12/12/2014 23:21:00",
-   "skus":{
-      "sku":"GDS3D23AA",
-      "image":"/9j/4AAQSkZJRgABAQEAYABgAAD/4QBaRXhpZgAATU0AKgAAAAgABQMBAA",
-      "option":"Canela",
-      "price":"33.50",
-      "active": true
-   }
+   "changeDateTime":"12/12/2014 23:21:00"
 }]
 ```
