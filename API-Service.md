@@ -60,16 +60,16 @@ P.s.: Futhermore some resource may have permission defined by Seller.
 To complete a full process with API Services you need to follow these steps exactly in the order described below.
 ```javascript
 1. Get an access token with authentication service.
-2. Create a company with company service to associate your sales.
-3. Create a seller with seller service to allow someone to login on APP.
-4. Create a product with product service. You can not sell a product.
-5. Create a product sku with product sku service. You can sell a product SKU.
-6. Create a table price with table price service to associate product prices.
-7. Create a product price with product price service.
+2. Create a user with user service to allow backoffice login.
+3. Create a customer with product customer.
+4. Create a product with product service.
 ```
 
 ### Authentication Service
 * [Login](Authentication Service)
+
+### Password Service
+* [Password](Password Service)
 
 ### Other Services
 **Vesion 1:**
