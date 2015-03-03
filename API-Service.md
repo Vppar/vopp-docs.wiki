@@ -5,7 +5,7 @@
 
 ### Filters applied to all APIs of Glowing Backend
 ```javascript
-[token, fromPage, limit, parentId]
+**Parameters: [token, fromPage, limit, parentId]**
 
 GET (BY ID): https://vopp.com.br/glowing-backend/api/v1/{service}/{serviceUUID}?token=d02ww5924aaa2fc2ab9e97757db28
 GET (BY CHANGE DATE): https://vopp.com.br/glowing-backend/api/v1/{service}?token=d02ww5924aaa2fc2ab9e97757db28&changeAfter=1355361803000
