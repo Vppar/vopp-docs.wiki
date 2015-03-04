@@ -81,3 +81,25 @@ Response (HTTP 200):
    "changeDateTime":"12/12/2014 23:21:00"
 }]
 ```
+P.S.: On this service you can use an additional parameter [onlyParents]
+
+###Retrieve by Parent Id###
+GET: [https://vopp.com.br/vopp/api/v1/product/findByParentId/54c69859b929715017000001?token=4aaa2fc2ab9e97757db28](https://vopp.com.br/vopp/api/v1/product/findByParentId/54c69859b929715017000001?token=4aaa2fc2ab9e97757db28)
+
+```javascript
+Response (HTTP 200):
+[{
+   "image":"/9j/4AAQSkZJRgABAQEAYABgAAD/4QBaRXhpZgAATU0AKgAAAAgABQMBAA",
+   "title":"Biscoitos",
+   "description":"Biscoito Bela Vitta",
+   "image":"1234",
+   "domainName":"",
+   "price":"3",
+   "sku":"1234",
+   "option":"1234",
+   "parentId":"54c69859b929715017000001",
+   "active":"true"
+   "createDateTime":"12/12/2014 22:10:00",
+   "changeDateTime":"12/12/2014 23:21:00"
+}]
+```
