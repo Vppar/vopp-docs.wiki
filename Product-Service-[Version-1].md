@@ -81,7 +81,7 @@ Response (HTTP 200):
    "changeDateTime":"12/12/2014 23:21:00"
 }]
 ```
-P.S.: On this service you can use an additional parameter [onlyParents]
+P.S.: On this service you can use an additional parameter [onlyParents=true]
 
 ###Retrieve by Parent Id###
 GET: [https://vopp.com.br/vopp/api/v1/product/findByParentId/54c69859b929715017000001?token=4aaa2fc2ab9e97757db28](https://vopp.com.br/vopp/api/v1/product/findByParentId/54c69859b929715017000001?token=4aaa2fc2ab9e97757db28)
