@@ -12,6 +12,8 @@ Request:
     "role": "admin",                // You can define as admin or seller.
     "fullName": "Joao Silva",
     "phone": "11988887777",
+    "cpf": "33322211122",
+    "timeZone": "+0300",
     "userPhoto":"/9j/4AAQSkZJRgABAQEAYABgAAD/4QBaRXhpZgAATU0AKgAAAAgABQMBAA",
     "nickName":"Joao",
     "active": true
@@ -35,6 +37,8 @@ Request:
     "role": "admin",                // You can define as admin or seller.
     "fullName": "Joao Silva",
     "phone": "11988887777",
+    "cpf": "33322211122",
+    "timeZone": "+0300",
     "userPhoto":"/9j/4AAQSkZJRgABAQEAYABgAAD/4QBaRXhpZgAATU0AKgAAAAgABQMBAA",
     "nickName":"Joao",
     "active": true
@@ -68,6 +72,8 @@ Response (HTTP 200):
     "domainName": "DOMINIO_DA_EMPRESA", // Define logical organization in database.
     "fullName": "Joao Silva",
     "phone": "11988887777",
+    "cpf": "33322211122",
+    "timeZone": "+0300",
     "userPhoto":"/9j/4AAQSkZJRgABAQEAYABgAAD/4QBaRXhpZgAATU0AKgAAAAgABQMBAA",
     "nickName":"Joao",
     "active": true
