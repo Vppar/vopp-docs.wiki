@@ -85,3 +85,18 @@ Response (HTTP 200):
 }]
 ```
 
+###Update Password###
+PUT: [https://vopp.com.br/vopp/api/v1/users/updatePassword/id?token=924aaa2fc2ab9e97757db28](https://vopp.com.br/vopp/api/v1/users/updatePassword/id?token=924aaa2fc2ab9e97757db28)
+
+```javascript
+Request:
+{      
+    "newPassword": "123456"
+```
+```javascript
+Response (HTTP 200):
+{
+    "id":"<id>"
+}
+```
+
