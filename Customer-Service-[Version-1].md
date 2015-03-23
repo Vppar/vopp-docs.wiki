@@ -12,6 +12,10 @@ Request:
    "cnpjOrCpf":"24512371397",   //CPF or CNPJ (Only numbers).
    "birthdate":"10101980",
    "active":true,
+   "personType":"PF",
+   "stateInscription":"12345",
+   "municipalInscription":"12345",
+   "documentRG":"445554441",
    "addresses":[
       {
          "street":"Rua João Silva",
@@ -79,6 +83,10 @@ Request:
    "cnpjOrCpf":"24512371397",   //CPF or CNPJ (Only numbers).
    "birthdate":"10/10/1980",
    "active":true,
+   "personType":"PF",
+   "stateInscription":"12345",
+   "municipalInscription":"12345",
+   "documentRG":"445554441",
    "addresses":[
       {
          "street":"Rua João Silva",
@@ -157,6 +165,10 @@ Response (HTTP 200):
    "cnpjOrCpf":"24512371397",   //CPF or CNPJ (Only numbers).
    "birthdate":"10/10/1980",
    "active":true,
+   "personType":"PF",
+   "stateInscription":"12345",
+   "municipalInscription":"12345",
+   "documentRG":"445554441",
    "addresses":[
       {
          "street":"Rua João Silva",
