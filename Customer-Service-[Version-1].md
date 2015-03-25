@@ -55,12 +55,12 @@ Request:
    "phones":[
       {
          "number":"11111111111",
-         "type":"commercial",
+         "type":"comercial",
          "main":true           //Define customer main phone.
       },
       {
          "number":"22222222222",
-         "type":"residential",
+         "type":"residencial",
          "main":false
       }
    ]
@@ -126,12 +126,12 @@ Request:
    "phones":[
       {
          "number":"11111111111",
-         "type":"commercial",
+         "type":"comercial",
          "main":true           //Define customer main phone.
       },
       {
          "number":"22222222222",
-         "type":"residential",
+         "type":"residencial",
          "main":false
       }
    ]
@@ -208,12 +208,12 @@ Response (HTTP 200):
    "phones":[
       {
          "number":"11111111111",
-         "type":"commercial",
+         "type":"comercial",
          "main":true           //Define customer main phone.
       },
       {
          "number":"22222222222",
-         "type":"residential",
+         "type":"residencial",
          "main":false
       }
    ]
