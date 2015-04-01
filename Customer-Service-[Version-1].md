@@ -11,7 +11,7 @@ Request:
    "customerName":"Valtanette de Paula",
    "cnpjOrCpf":"24512371397",   //CPF or CNPJ (Only numbers).
    "birthdate":"10101980",
-   "active":true,
+   "active":"true",
    "personType":"PF",
    "stateInscription":"12345",
    "municipalInscription":"12345",
@@ -27,7 +27,7 @@ Request:
          "zipCode":"12000000",
          "country":"Brasil",
          "type":"COMERCIAL",
-         "main":true           //Define customer main address.
+         "main":"true"           //Define customer main address.
       },
       {
          "street":"Rua João Silva",
@@ -39,24 +39,24 @@ Request:
          "zipCode":"12000000",
          "country":"Brasil",
          "type":"COMERCIAL",
-         "main":false
+         "main":"false"
       }
    ],
    "emails":[
       {
          "email":"joao.sila@bol.com.br",
-         "main":true
+         "main":"true"
       },
       {
          "email":"joaosssl@gmail.com",
-         "main":false          //Define customer main email.
+         "main":"false"          //Define customer main email.
       }
    ],
    "phones":[
       {
          "number":"11111111111",
          "type":"comercial",
-         "main":true           //Define customer main phone.
+         "main":"true"           //Define customer main phone.
       },
       {
          "number":"22222222222",
@@ -82,7 +82,7 @@ Request:
    "customerName":"Valtanette de Paula",
    "cnpjOrCpf":"24512371397",   //CPF or CNPJ (Only numbers).
    "birthdate":"10/10/1980",
-   "active":true,
+   "active":"true",
    "personType":"PF",
    "stateInscription":"12345",
    "municipalInscription":"12345",
@@ -164,7 +164,7 @@ Response (HTTP 200):
    "customerName":"Valtanette de Paula",
    "cnpjOrCpf":"24512371397",   //CPF or CNPJ (Only numbers).
    "birthdate":"10/10/1980",
-   "active":true,
+   "active":"true",
    "personType":"PF",
    "stateInscription":"12345",
    "municipalInscription":"12345",
