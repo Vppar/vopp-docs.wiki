@@ -19,7 +19,7 @@ Request:
    "addresses":[
       {
          "street":"Rua João Silva",
-         "number":123,
+         "number":"123 frente",
          "complement":"APTO 111",
          "neighborhood":"Centro",
          "state":"SC",
@@ -31,7 +31,7 @@ Request:
       },
       {
          "street":"Rua João Silva",
-         "number":123,
+         "number":"123 frente",
          "complement":"APTO 111",
          "neighborhood":"Centro",
          "state":"SC",
