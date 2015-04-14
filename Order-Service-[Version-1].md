@@ -7,7 +7,7 @@ POST: [https://vopp.com.br/vopp/api/v1/orders?token=4aaa2fc2ab9e97757db28](https
 
 ```javascript
 Request:
- {{
+ {
         "active": true,
 		"orderDiscount":"10",
         "items": [
