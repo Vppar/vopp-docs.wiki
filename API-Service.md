@@ -65,7 +65,7 @@ To complete a full process with API Services you need to follow these steps exac
 ```javascript
 1. Get an access token with authentication service.
 2. Create a user with user service to allow backoffice login.
-3. Create a customer with product customer.
+3. Create a customer with customer service.
 4. Create a product with product service.
 ```
 
@@ -81,6 +81,3 @@ To complete a full process with API Services you need to follow these steps exac
 * [Customer](Customer Service [Version 1])
 * [Supplier](Supplier Service [Version 1])
 * [Product](Product Service [Version 1])
-* [Price Table](Price Table Service [Version 1])     // DEPRECATED
-* [Product Price](Product Price Service [Version 1]) // DEPRECATED
-* [Company](Company Service [Version 1])             // DEPRECATED
