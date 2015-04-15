@@ -76,7 +76,7 @@ To complete a full process with API Services you need to follow these steps exac
 * [Password](Password Service)
 
 ### Other Services
-**Vesion 1:**
+**Version 1:**
 * [Users](User Service [Version 1])
 * [Customer](Customer Service [Version 1])
 * [Supplier](Supplier Service [Version 1])
