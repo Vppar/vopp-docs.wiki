@@ -9,19 +9,33 @@ POST: [https://vopp.com.br/vopp/api/v1/orders?token=4aaa2fc2ab9e97757db28](https
 Request:
  {
         "active": true,
-		"orderDiscount":"10",
+	"orderDiscount":"10",
+        "customerId": "54c69859b929715017000001",
+        "orderTotal": "3",
+        "payments": [
+            {
+               "type": "CARTAO DE CREDITO VISA",
+               "installments": "1",
+               "totalAmount": "1.50"
+            },
+            {
+               "type": "CARTAO DE CREDITO VISA",
+               "installments": "1",
+               "totalAmount": "1.50"
+            }
+        ]
         "items": [
             {
                 "productId": "54c69859b929715017000001",
                 "quantity": "2",
-                "unitPrice": "11.11",
-                "totalPrice": "22.22",
+                "unitPrice": "1",
+                "totalPrice": "2",
             },
             {
                 "productId": "54c69859b929715017000001",
                 "quantity": "1",
-                "unitPrice": "22.22",
-                "totalPrice": "22.22",
+                "unitPrice": "1",
+                "totalPrice": "1",
             }
         ]
 }
@@ -38,23 +52,35 @@ PUT: [https://vopp.com.br/vopp/api/v1/orders/id?token=4aaa2fc2ab9e97757db28](htt
 
 ```javascript
 Request:
-{
+ {
         "active": true,
-		"orderDiscount":"10",
+	"orderDiscount":"10",
+        "customerId": "54c69859b929715017000001",
+        "orderTotal": "3",
+        "payments": [
+            {
+               "type": "CARTAO DE CREDITO VISA",
+               "installments": "1",
+               "totalAmount": "1.50"
+            },
+            {
+               "type": "CARTAO DE CREDITO VISA",
+               "installments": "1",
+               "totalAmount": "1.50"
+            }
+        ],
         "items": [
             {
                 "productId": "54c69859b929715017000001",
                 "quantity": "2",
-                "unitPrice": "11.11",
-                "totalPrice": "22.22",
-                "_id": "552d7adec384c9dc142af83f"
+                "unitPrice": "1",
+                "totalPrice": "2",
             },
             {
                 "productId": "54c69859b929715017000001",
                 "quantity": "1",
-                "unitPrice": "22.22",
-                "totalPrice": "22.22",
-                "_id": "552d7adec384c9dc142af83e"
+                "unitPrice": "1",
+                "totalPrice": "1",
             }
         ]
 }
@@ -86,19 +112,35 @@ Response (HTTP 200):
         "createDateTime": 1429043934491,
         "domainName": "YYYY",
         "active": true,
+        "customerId": "54c69859b929715017000001",
+        "orderTotal": "3",
+        "payments": [
+            {
+               "type": "CARTAO DE CREDITO VISA",
+               "installments": "1",
+               "totalAmount": "1.50",
+                "_id": "552d7adec384c9dc142af83f"
+            },
+            {
+               "type": "CARTAO DE CREDITO VISA",
+               "installments": "1",
+               "totalAmount": "1.50",
+                "_id": "552d7adec384c9dc142af83f"
+            }
+        ],
         "items": [
             {
                 "productId": "54c69859b929715017000001",
                 "quantity": "2",
-                "unitPrice": "11.11",
-                "totalPrice": "22.22",
+                "unitPrice": "1",
+                "totalPrice": "2",
                 "_id": "552d7adec384c9dc142af83f"
             },
             {
                 "productId": "54c69859b929715017000001",
                 "quantity": "1",
-                "unitPrice": "22.22",
-                "totalPrice": "22.22",
+                "unitPrice": "1",
+                "totalPrice": "1",
                 "_id": "552d7adec384c9dc142af83e"
             }
         ]
