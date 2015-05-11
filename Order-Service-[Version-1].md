@@ -7,37 +7,47 @@ POST: [https://vopp.com.br/vopp/api/v1/orders?token=4aaa2fc2ab9e97757db28](https
 
 ```javascript
 Request:
- {
-        "active": true,
-        "orderDiscount":"10",
-        "customerId": "54c69859b929715017000001",
-        "orderTotal": "3",
-        "payments": [
-            {
-               "type": "CARTAO DE CREDITO VISA",
-               "installments": "1",
-               "totalAmount": "1.50"
-            },
-            {
-               "type": "CARTAO DE CREDITO VISA",
-               "installments": "1",
-               "totalAmount": "1.50"
-            }
-        ]
-        "items": [
-            {
-                "productId": "54c69859b929715017000001",
-                "quantity": "2",
-                "unitPrice": "1",
-                "totalPrice": "2",
-            },
-            {
-                "productId": "54c69859b929715017000001",
-                "quantity": "1",
-                "unitPrice": "1",
-                "totalPrice": "1",
-            }
-        ]
+{
+   "active":true,
+   "orderTotal":"22.22",
+   "orderDate":"12122014",
+   "customerId":"54c69859b929715017000002",
+   "consultantName":"JOAO",
+   "customerName":"JOANA",
+   "billedOrInvoiced":"FATURADO",
+   "freightPrice":"1.00",
+   "insurancePrice":"1.00",
+   "retentionValue":"1.00",
+   "observation":"desc",
+   "others":"outros",
+   "payments":[
+      {
+         "type":"CARTAO_DE_CREDITO_VISA",
+         "installments":"2",
+         "totalAmount":"11.11",
+         "_id":"555135490d36b54016a29bba"
+      }
+   ],
+   "items":[
+      {
+         "productId":"54c69859b929715017000001",
+         "quantity":"2",
+         "unitPrice":"11.11",
+         "totalPrice":"22.22",
+         "unitDescription":"CX",
+         "itemDiscount":"1.00",
+         "_id":"555135490d36b54016a29bbc"
+      },
+      {
+         "productId":"54c69859b929715017000001",
+         "quantity":"1",
+         "unitPrice":"22.22",
+         "totalPrice":"22.22",
+         "unitDescription":"CX",
+         "itemDiscount":"1.00",
+         "_id":"555135490d36b54016a29bbb"
+      }
+   ]
 }
 ```
 ```javascript
@@ -52,37 +62,47 @@ PUT: [https://vopp.com.br/vopp/api/v1/orders/id?token=4aaa2fc2ab9e97757db28](htt
 
 ```javascript
 Request:
- {
-        "active": true,
-        "orderDiscount":"10",
-        "customerId": "54c69859b929715017000001",
-        "orderTotal": "3",
-        "payments": [
-            {
-               "type": "CARTAO DE CREDITO VISA",
-               "installments": "1",
-               "totalAmount": "1.50"
-            },
-            {
-               "type": "CARTAO DE CREDITO VISA",
-               "installments": "1",
-               "totalAmount": "1.50"
-            }
-        ],
-        "items": [
-            {
-                "productId": "54c69859b929715017000001",
-                "quantity": "2",
-                "unitPrice": "1",
-                "totalPrice": "2",
-            },
-            {
-                "productId": "54c69859b929715017000001",
-                "quantity": "1",
-                "unitPrice": "1",
-                "totalPrice": "1",
-            }
-        ]
+{
+   "active":true,
+   "orderTotal":"22.22",
+   "orderDate":"12122014",
+   "customerId":"54c69859b929715017000002",
+   "consultantName":"JOAO",
+   "customerName":"JOANA",
+   "billedOrInvoiced":"FATURADO",
+   "freightPrice":"1.00",
+   "insurancePrice":"1.00",
+   "retentionValue":"1.00",
+   "observation":"desc",
+   "others":"outros",
+   "payments":[
+      {
+         "type":"CARTAO_DE_CREDITO_VISA",
+         "installments":"2",
+         "totalAmount":"11.11",
+         "_id":"555135490d36b54016a29bba"
+      }
+   ],
+   "items":[
+      {
+         "productId":"54c69859b929715017000001",
+         "quantity":"2",
+         "unitPrice":"11.11",
+         "totalPrice":"22.22",
+         "unitDescription":"CX",
+         "itemDiscount":"1.00",
+         "_id":"555135490d36b54016a29bbc"
+      },
+      {
+         "productId":"54c69859b929715017000001",
+         "quantity":"1",
+         "unitPrice":"22.22",
+         "totalPrice":"22.22",
+         "unitDescription":"CX",
+         "itemDiscount":"1.00",
+         "_id":"555135490d36b54016a29bbb"
+      }
+   ]
 }
 ```
 ```javascript
@@ -107,42 +127,49 @@ GET: [https://vopp.com.br/vopp/api/v1/orders/id?token=4aaa2fc2ab9e97757db28](htt
 ```javascript
 Response (HTTP 200):
 [{
-        "_id": "552d7adec384c9dc142af83d",
-        "changeDateTime": 1429043983165,
-        "createDateTime": 1429043934491,
-        "domainName": "YYYY",
-        "active": true,
-        "customerId": "54c69859b929715017000001",
-        "orderTotal": "3",
-        "payments": [
-            {
-               "type": "CARTAO DE CREDITO VISA",
-               "installments": "1",
-               "totalAmount": "1.50",
-                "_id": "552d7adec384c9dc142af83f"
-            },
-            {
-               "type": "CARTAO DE CREDITO VISA",
-               "installments": "1",
-               "totalAmount": "1.50",
-                "_id": "552d7adec384c9dc142af83f"
-            }
-        ],
-        "items": [
-            {
-                "productId": "54c69859b929715017000001",
-                "quantity": "2",
-                "unitPrice": "1",
-                "totalPrice": "2",
-                "_id": "552d7adec384c9dc142af83f"
-            },
-            {
-                "productId": "54c69859b929715017000001",
-                "quantity": "1",
-                "unitPrice": "1",
-                "totalPrice": "1",
-                "_id": "552d7adec384c9dc142af83e"
-            }
-        ]
+   "_id":"555135490d36b54016a29bb9",
+   "changeDateTime":1431385417213,
+   "createDateTime":1431385417213,
+   "domainName":"TESTE",
+   "active":true,
+   "orderTotal":"22.22",
+   "orderDate":"12122014",
+   "customerId":"54c69859b929715017000002",
+   "consultantName":"JOAO",
+   "customerName":"JOANA",
+   "billedOrInvoiced":"FATURADO",
+   "freightPrice":"1.00",
+   "insurancePrice":"1.00",
+   "retentionValue":"1.00",
+   "observation":"desc",
+   "others":"outros",
+   "payments":[
+      {
+         "type":"CARTAO_DE_CREDITO_VISA",
+         "installments":"2",
+         "totalAmount":"11.11",
+         "_id":"555135490d36b54016a29bba"
+      }
+   ],
+   "items":[
+      {
+         "productId":"54c69859b929715017000001",
+         "quantity":"2",
+         "unitPrice":"11.11",
+         "totalPrice":"22.22",
+         "unitDescription":"CX",
+         "itemDiscount":"1.00",
+         "_id":"555135490d36b54016a29bbc"
+      },
+      {
+         "productId":"54c69859b929715017000001",
+         "quantity":"1",
+         "unitPrice":"22.22",
+         "totalPrice":"22.22",
+         "unitDescription":"CX",
+         "itemDiscount":"1.00",
+         "_id":"555135490d36b54016a29bbb"
+      }
+   ]
 }]
 ```
