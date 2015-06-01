@@ -3,7 +3,7 @@ This service should be used to create, retrieve, update or delete a customer.
 P.S.: You must add executeForDomain parameter when you are sending a token of a ROOT user.
 
 ###Create###
-POST: [https://vopp.com.br/vopp/api/v1/customers?token=2ww5924aaa2fc2ab9e97757db28](https://vopp.com.br/vopp/api/v1/customers?token=2ww5924aaa2fc2ab9e97757db28)
+POST: [http://testlink.vopp.com.br/api/v1/customers?token=2ww5924aaa2fc2ab9e97757db28](http://testlink.vopp.com.br/api/v1/customers?token=2ww5924aaa2fc2ab9e97757db28)
 
 ```javascript
 Request:
@@ -80,7 +80,7 @@ Response (HTTP 201):
 ```
 
 ###Update###
-PUT: [https://vopp.com.br/vopp/api/v1/customers/id?token=2ww5924aaa2fc2ab9e97757db28](https://vopp.com.br/vopp/api/v1/customers/id?token=2ww5924aaa2fc2ab9e97757db28)
+PUT: [http://testlink.vopp.com.br/api/v1/customers/id?token=2ww5924aaa2fc2ab9e97757db28](http://testlink.vopp.com.br/api/v1/customers/id?token=2ww5924aaa2fc2ab9e97757db28)
 
 ```javascript
 Request:
@@ -157,7 +157,7 @@ Response (HTTP 200):
 ```
 
 ###Delete###
-DELETE: [https://vopp.com.br/vopp/api/v1/customers/id?token=2ww5924aaa2fc2ab9e97757db28](https://vopp.com.br/vopp/api/v1/customers/id?token=2ww5924aaa2fc2ab9e97757db28)
+DELETE: [http://testlink.vopp.com.br/api/v1/customers/id?token=2ww5924aaa2fc2ab9e97757db28](http://testlink.vopp.com.br/api/v1/customers/id?token=2ww5924aaa2fc2ab9e97757db28)
 
 ```javascript
 Response (HTTP 200):
@@ -167,7 +167,7 @@ Response (HTTP 200):
 ```
 
 ###Retrieve###
-GET: [https://vopp.com.br/vopp/api/v1/customers/id?token=2ww5924aaa2fc2ab9e97757db28](https://vopp.com.br/vopp/api/v1/customers/id?token=2ww5924aaa2fc2ab9e97757db28)
+GET: [http://testlink.vopp.com.br/api/v1/customers/id?token=2ww5924aaa2fc2ab9e97757db28](http://testlink.vopp.com.br/api/v1/customers/id?token=2ww5924aaa2fc2ab9e97757db28)
 
 ```javascript
 Response (HTTP 200):
