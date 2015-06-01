@@ -3,7 +3,7 @@ This service should be used to create, retrieve, update or delete a product or a
 P.S.: You must add executeForDomain parameter when you are sending a token of a ROOT user.
 
 ###Create###
-POST: [https://vopp.com.br/vopp/api/v1/product?token=4aaa2fc2ab9e97757db28](https://vopp.com.br/vopp/api/v1/product?token=4aaa2fc2ab9e97757db28)
+POST: [http://testlink.vopp.com.br/api/v1/product?token=4aaa2fc2ab9e97757db28](http://testlink.vopp.com.br/api/v1/product?token=4aaa2fc2ab9e97757db28)
 
 ```javascript
 Request:
@@ -45,7 +45,7 @@ Response (HTTP 201):
 ```
 
 ###Update###
-PUT: [https://vopp.com.br/vopp/api/v1/product/id?token=4aaa2fc2ab9e97757db28](https://vopp.com.br/vopp/api/v1/product/id?token=4aaa2fc2ab9e97757db28)
+PUT: [http://testlink.vopp.com.br/api/v1/product/id?token=4aaa2fc2ab9e97757db28](http://testlink.vopp.com.br/api/v1/product/id?token=4aaa2fc2ab9e97757db28)
 
 ```javascript
 Request:
@@ -87,7 +87,7 @@ Response (HTTP 200):
 ```
 
 ###Delete###
-DELETE: [https://opp.com.br/vopp/api/v1/product/id?token=4aaa2fc2ab9e97757db28](https://vopp.com.br/vopp/api/v1/product/id?token=4aaa2fc2ab9e97757db28)
+DELETE: [https://opp.com.br/vopp/api/v1/product/id?token=4aaa2fc2ab9e97757db28](http://testlink.vopp.com.br/api/v1/product/id?token=4aaa2fc2ab9e97757db28)
 
 ```javascript
 Response (HTTP 200):
@@ -96,7 +96,7 @@ Response (HTTP 200):
 }
 ```
 ###Retrieve###
-GET: [https://vopp.com.br/vopp/api/v1/product/id?token=4aaa2fc2ab9e97757db28](https://vopp.com.br/vopp/api/v1/product/id?token=4aaa2fc2ab9e97757db28)
+GET: [http://testlink.vopp.com.br/api/v1/product/id?token=4aaa2fc2ab9e97757db28](http://testlink.vopp.com.br/api/v1/product/id?token=4aaa2fc2ab9e97757db28)
 
 ```javascript
 Response (HTTP 200):
@@ -135,7 +135,7 @@ Response (HTTP 200):
 P.S.: On this service you can use an additional parameter [onlyParents=true]
 
 ###Retrieve by Parent Id###
-GET: [https://vopp.com.br/vopp/api/v1/product/findByParentId/54c69859b929715017000001?token=4aaa2fc2ab9e97757db28](https://vopp.com.br/vopp/api/v1/product/findByParentId/54c69859b929715017000001?token=4aaa2fc2ab9e97757db28)
+GET: [http://testlink.vopp.com.br/api/v1/product/findByParentId/54c69859b929715017000001?token=4aaa2fc2ab9e97757db28](http://testlink.vopp.com.br/api/v1/product/findByParentId/54c69859b929715017000001?token=4aaa2fc2ab9e97757db28)
 
 ```javascript
 Response (HTTP 200):
