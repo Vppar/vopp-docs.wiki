@@ -9,6 +9,12 @@ POST: [https://vopp.com.br/vopp/api/v1/customers?token=2ww5924aaa2fc2ab9e97757db
 Request:
 { 
    "customerName":"Valtanette de Paula",
+   "sellerId":"54c7c4c5a4f6d23415000001",
+   "sellerName":"João Souza",
+   "simplesNacional":true,
+   "creditLimit":"8.500",
+   "openInstallments": 7,
+   "financialRestriction":true,
    "cnpjOrCpf":"24512371397",   //CPF or CNPJ (Only numbers).
    "birthdate":"10101980",
    "active":"true",
@@ -80,8 +86,14 @@ PUT: [https://vopp.com.br/vopp/api/v1/customers/id?token=2ww5924aaa2fc2ab9e97757
 Request:
 { 
    "customerName":"Valtanette de Paula",
+   "sellerId":"54c7c4c5a4f6d23415000001",
+   "sellerName":"João Souza",
+   "simplesNacional":true,
+   "creditLimit":"8.500",
+   "openInstallments": 7,
+   "financialRestriction":true,
    "cnpjOrCpf":"24512371397",   //CPF or CNPJ (Only numbers).
-   "birthdate":"10/10/1980",
+   "birthdate":"10101980",
    "active":"true",
    "personType":"PF",
    "stateInscription":"12345",
@@ -90,7 +102,7 @@ Request:
    "addresses":[
       {
          "street":"Rua João Silva",
-         "number":123,
+         "number":"123 frente",
          "complement":"APTO 111",
          "neighborhood":"Centro",
          "state":"SC",
@@ -98,11 +110,11 @@ Request:
          "zipCode":"12000000",
          "country":"Brasil",
          "type":"COMERCIAL",
-         "main":true           //Define customer main address.
+         "main":"true"           //Define customer main address.
       },
       {
          "street":"Rua João Silva",
-         "number":123,
+         "number":"123 frente",
          "complement":"APTO 111",
          "neighborhood":"Centro",
          "state":"SC",
@@ -110,24 +122,24 @@ Request:
          "zipCode":"12000000",
          "country":"Brasil",
          "type":"COMERCIAL",
-         "main":false
+         "main":"false"
       }
    ],
    "emails":[
       {
          "email":"joao.sila@bol.com.br",
-         "main":true
+         "main":"true"
       },
       {
          "email":"joaosssl@gmail.com",
-         "main":false          //Define customer main email.
+         "main":"false"          //Define customer main email.
       }
    ],
    "phones":[
       {
          "number":"11111111111",
          "type":"comercial",
-         "main":true           //Define customer main phone.
+         "main":"true"           //Define customer main phone.
       },
       {
          "number":"22222222222",
@@ -162,8 +174,14 @@ Response (HTTP 200):
 [{ 
    "id":"54c7c4c5a4f6d23415000001",
    "customerName":"Valtanette de Paula",
+   "sellerId":"54c7c4c5a4f6d23415000001",
+   "sellerName":"João Souza",
+   "simplesNacional":true,
+   "creditLimit":"8.500",
+   "openInstallments": 7,
+   "financialRestriction":true,
    "cnpjOrCpf":"24512371397",   //CPF or CNPJ (Only numbers).
-   "birthdate":"10/10/1980",
+   "birthdate":"10101980",
    "active":"true",
    "personType":"PF",
    "stateInscription":"12345",
@@ -172,7 +190,7 @@ Response (HTTP 200):
    "addresses":[
       {
          "street":"Rua João Silva",
-         "number":123,
+         "number":"123 frente",
          "complement":"APTO 111",
          "neighborhood":"Centro",
          "state":"SC",
@@ -180,11 +198,11 @@ Response (HTTP 200):
          "zipCode":"12000000",
          "country":"Brasil",
          "type":"COMERCIAL",
-         "main":true           //Define customer main address.
+         "main":"true"           //Define customer main address.
       },
       {
          "street":"Rua João Silva",
-         "number":123,
+         "number":"123 frente",
          "complement":"APTO 111",
          "neighborhood":"Centro",
          "state":"SC",
@@ -192,24 +210,24 @@ Response (HTTP 200):
          "zipCode":"12000000",
          "country":"Brasil",
          "type":"COMERCIAL",
-         "main":false
+         "main":"false"
       }
    ],
    "emails":[
       {
          "email":"joao.sila@bol.com.br",
-         "main":true
+         "main":"true"
       },
       {
          "email":"joaosssl@gmail.com",
-         "main":false          //Define customer main email.
+         "main":"false"          //Define customer main email.
       }
    ],
    "phones":[
       {
          "number":"11111111111",
          "type":"comercial",
-         "main":true           //Define customer main phone.
+         "main":"true"           //Define customer main phone.
       },
       {
          "number":"22222222222",
