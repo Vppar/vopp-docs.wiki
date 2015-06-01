@@ -145,7 +145,7 @@ Response (HTTP 200):
 ```
 
 ###Delete###
-DELETE: [http://testlink.vopp.com.br/api/v1/supplier/id?token=2ww5924aaa2fc2ab9e97757db28](http://testlink.vopp.com.br/api/v1/supplier/id?token=2ww5924aaa2fc2ab9e97757db28)
+DELETE: [http://testlink.vopp.com.br/api/v1/suppliers/id?token=2ww5924aaa2fc2ab9e97757db28](http://testlink.vopp.com.br/api/v1/suppliers/id?token=2ww5924aaa2fc2ab9e97757db28)
 
 ```javascript
 Response (HTTP 200):
@@ -155,7 +155,7 @@ Response (HTTP 200):
 ```
 
 ###Retrieve###
-GET: [http://testlink.vopp.com.br/api/v1/supplier/id?token=2ww5924aaa2fc2ab9e97757db28](http://testlink.vopp.com.br/api/v1/supplier/id?token=2ww5924aaa2fc2ab9e97757db28)
+GET: [http://testlink.vopp.com.br/api/v1/suppliers/id?token=2ww5924aaa2fc2ab9e97757db28](http://testlink.vopp.com.br/api/v1/suppliers/id?token=2ww5924aaa2fc2ab9e97757db28)
 
 ```javascript
 Response (HTTP 200):
