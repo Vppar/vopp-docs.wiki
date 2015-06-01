@@ -1,6 +1,6 @@
 This service should be used to renew user password.
 
-POST: [https://vopp.com.br/vopp/api/renewPassword](https://vopp.com.br/vopp/api/renewPassword)
+POST: [http://testlink.vopp.com.br/api/renewPassword](http://testlink.vopp.com.br/api/renewPassword)
 
 ```javascript
 Request:
