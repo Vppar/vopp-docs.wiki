@@ -3,7 +3,7 @@ This service should be used to create, retrieve, update or delete users.
 P.S.: You must add executeForDomain parameter when you are sending a token of a ROOT user.
 
 ###Create###
-POST: [https://vopp.com.br/vopp/api/v1/users?token=924aaa2fc2ab9e97757db28](https://vopp.com.br/vopp/api/v1/users?token=924aaa2fc2ab9e97757db28)
+POST: [http://testlink.vopp.com.br/api/v1/users?token=924aaa2fc2ab9e97757db28](http://testlink.vopp.com.br/api/v1/users?token=924aaa2fc2ab9e97757db28)
 
 ```javascript
 Request:
@@ -29,7 +29,7 @@ Response (HTTP 201):
 An e-mail with password will be send to user.
 
 ###Update###
-PUT: [https://vopp.com.br/vopp/api/v1/users/id?token=924aaa2fc2ab9e97757db28](https://vopp.com.br/vopp/api/v1/users/id?token=924aaa2fc2ab9e97757db28)
+PUT: [http://testlink.vopp.com.br/api/v1/users/id?token=924aaa2fc2ab9e97757db28](http://testlink.vopp.com.br/api/v1/users/id?token=924aaa2fc2ab9e97757db28)
 
 ```javascript
 Request:
@@ -53,7 +53,7 @@ Response (HTTP 200):
 ```
 
 ###Delete###
-DELETE: [https://vopp.com.br/vopp/api/v1/users/id?token=924aaa2fc2ab9e97757db28](https://vopp.com.br/vopp/api/v1/users/id?token=924aaa2fc2ab9e97757db28)
+DELETE: [http://testlink.vopp.com.br/api/v1/users/id?token=924aaa2fc2ab9e97757db28](http://testlink.vopp.com.br/api/v1/users/id?token=924aaa2fc2ab9e97757db28)
 
 ```javascript
 Response (HTTP 200):
@@ -63,7 +63,7 @@ Response (HTTP 200):
 ```
 
 ###Retrieve###
-GET: [https://vopp.com.br/vopp/api/v1/users/id?token=924aaa2fc2ab9e97757db28](https://vopp.com.br/vopp/api/v1/users/id?token=924aaa2fc2ab9e97757db28)
+GET: [http://testlink.vopp.com.br/api/v1/users/id?token=924aaa2fc2ab9e97757db28](http://testlink.vopp.com.br/api/v1/users/id?token=924aaa2fc2ab9e97757db28)
 
 ```javascript
 Response (HTTP 200):
@@ -86,7 +86,7 @@ Response (HTTP 200):
 ```
 
 ###Update Password###
-PUT: [https://vopp.com.br/vopp/api/v1/users/updatePassword/id?token=924aaa2fc2ab9e97757db28](https://vopp.com.br/vopp/api/v1/users/updatePassword/id?token=924aaa2fc2ab9e97757db28)
+PUT: [http://testlink.vopp.com.br/api/v1/users/updatePassword/id?token=924aaa2fc2ab9e97757db28](http://testlink.vopp.com.br/api/v1/users/updatePassword/id?token=924aaa2fc2ab9e97757db28)
 
 ```javascript
 Request:
@@ -99,4 +99,3 @@ Response (HTTP 200):
     "id":"<id>"
 }
 ```
-
