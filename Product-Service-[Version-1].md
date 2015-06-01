@@ -14,10 +14,26 @@ Request:
    "image":"1234",
    "domainName":"",
    "price":"3",
+   "specialPrice":"1.80",
    "session":"seção 1",
    "line":"linha 1",
    "sku":"1234",
-   "option":"1234",
+   "option":"branco",
+   "option2":"P",
+   "imported":true,
+   "brand":"Marca A",
+   "stockMin":10,
+   "stockMax":"500,
+   "stockDates":[
+      {
+        "date":"27072015,
+        "qty":500
+      },
+      {
+        "date":"13062015,
+        "qty":700
+      },
+    ],
    "parentId":"54c69859b929715017000001",
    "active":"true"
 }
@@ -41,10 +57,26 @@ Request:
    "image":"1234",
    "domainName":"",
    "price":"3",
+   "specialPrice":"1.80",
    "session":"seção 1",
    "line":"linha 1",
    "sku":"1234",
-   "option":"1234",
+   "option":"branco",
+   "option2":"P",
+   "imported":true,
+   "brand":"Marca A",
+   "stockMin":10,
+   "stockMax":"500,
+   "stockDates":[
+      {
+        "date":"27072015,
+        "qty":500
+      },
+      {
+        "date":"13062015,
+        "qty":700
+      },
+    ],
    "parentId":"54c69859b929715017000001",
    "active":"true"
 }
@@ -77,10 +109,26 @@ Response (HTTP 200):
    "image":"1234",
    "domainName":"",
    "price":"3",
+   "specialPrice":"1.80",
    "session":"seção 1",
    "line":"linha 1",
    "sku":"1234",
-   "option":"1234",
+   "option":"branco",
+   "option2":"P",
+   "imported":true,
+   "brand":"Marca A",
+   "stockMin":10,
+   "stockMax":"500,
+   "stockDates":[
+      {
+        "date":"27072015,
+        "qty":500
+      },
+      {
+        "date":"13062015,
+        "qty":700
+      },
+    ],
    "parentId":"54c69859b929715017000001",
    "active":"true"
    "createDateTime":"12/12/2014 22:10:00",
@@ -101,10 +149,26 @@ Response (HTTP 200):
    "image":"1234",
    "domainName":"",
    "price":"3",
+   "specialPrice":"1.80",
    "session":"seção 1",
    "line":"linha 1",
    "sku":"1234",
-   "option":"1234",
+   "option":"branco",
+   "option2":"P",
+   "imported":true,
+   "brand":"Marca A",
+   "stockMin":10,
+   "stockMax":"500,
+   "stockDates":[
+      {
+        "date":"27072015,
+        "qty":500
+      },
+      {
+        "date":"13062015,
+        "qty":700
+      },
+    ],
    "parentId":"54c69859b929715017000001",
    "active":"true"
    "createDateTime":"12/12/2014 22:10:00",
