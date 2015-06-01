@@ -23,7 +23,7 @@ Request:
    "imported":true,
    "brand":"Marca A",
    "stockMin":10,
-   "stockMax":"500,
+   "stockMax":500,
    "stockDates":[
       {
         "date":"27072015,
@@ -66,7 +66,7 @@ Request:
    "imported":true,
    "brand":"Marca A",
    "stockMin":10,
-   "stockMax":"500,
+   "stockMax":500,
    "stockDates":[
       {
         "date":"27072015,
@@ -118,7 +118,7 @@ Response (HTTP 200):
    "imported":true,
    "brand":"Marca A",
    "stockMin":10,
-   "stockMax":"500,
+   "stockMax":500,
    "stockDates":[
       {
         "date":"27072015,
@@ -158,7 +158,7 @@ Response (HTTP 200):
    "imported":true,
    "brand":"Marca A",
    "stockMin":10,
-   "stockMax":"500,
+   "stockMax":500,
    "stockDates":[
       {
         "date":"27072015,
