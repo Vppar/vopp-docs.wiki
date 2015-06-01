@@ -26,13 +26,13 @@ Request:
    "stockMax":500,
    "stockDates":[
       {
-        "date":"27072015,
+        "date":"27072015",
         "qty":500
       },
       {
-        "date":"13062015,
+        "date":"13062015",
         "qty":700
-      },
+      }
     ],
    "parentId":"54c69859b929715017000001",
    "active":"true"
@@ -69,13 +69,13 @@ Request:
    "stockMax":500,
    "stockDates":[
       {
-        "date":"27072015,
+        "date":"27072015",
         "qty":500
       },
       {
-        "date":"13062015,
+        "date":"13062015",
         "qty":700
-      },
+      }
     ],
    "parentId":"54c69859b929715017000001",
    "active":"true"
@@ -121,13 +121,13 @@ Response (HTTP 200):
    "stockMax":500,
    "stockDates":[
       {
-        "date":"27072015,
+        "date":"27072015",
         "qty":500
       },
       {
-        "date":"13062015,
+        "date":"13062015",
         "qty":700
-      },
+      }
     ],
    "parentId":"54c69859b929715017000001",
    "active":"true"
@@ -161,13 +161,13 @@ Response (HTTP 200):
    "stockMax":500,
    "stockDates":[
       {
-        "date":"27072015,
+        "date":"27072015",
         "qty":500
       },
       {
-        "date":"13062015,
+        "date":"13062015",
         "qty":700
-      },
+      }
     ],
    "parentId":"54c69859b929715017000001",
    "active":"true"
