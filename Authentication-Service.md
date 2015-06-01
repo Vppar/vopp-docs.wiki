@@ -1,6 +1,6 @@
 This service should be used to get an access token for the application.
 
-POST: [https://vopp.com.br/vopp/api/authentication](https://vopp.com.br/vopp/api/authentication)
+POST: [http://testlink.vopp.com.br/api/authentication](http://testlink.vopp.com.br/api/authentication)
 ```javascript
 Request: 
 {
