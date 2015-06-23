@@ -31,6 +31,7 @@ Request:
    ],
    "items":[
       {
+         "productSku":"12354874523",
          "productId":"54c69859b929715017000001",
          "quantity":"2",
          "unitPrice":"11.11",
@@ -40,6 +41,7 @@ Request:
          "_id":"555135490d36b54016a29bbc"
       },
       {
+         "productSku":"12354874523",
          "productId":"54c69859b929715017000001",
          "quantity":"1",
          "unitPrice":"22.22",
@@ -87,6 +89,7 @@ Request:
    ],
    "items":[
       {
+         "productSku":"12354874523",
          "productId":"54c69859b929715017000001",
          "quantity":"2",
          "unitPrice":"11.11",
@@ -96,6 +99,7 @@ Request:
          "_id":"555135490d36b54016a29bbc"
       },
       {
+         "productSku":"12354874523",
          "productId":"54c69859b929715017000001",
          "quantity":"1",
          "unitPrice":"22.22",
@@ -156,6 +160,7 @@ Response (HTTP 200):
    ],
    "items":[
       {
+         "productSku":"12354874523",
          "productId":"54c69859b929715017000001",
          "quantity":"2",
          "unitPrice":"11.11",
@@ -165,6 +170,7 @@ Response (HTTP 200):
          "_id":"555135490d36b54016a29bbc"
       },
       {
+         "productSku":"12354874523",
          "productId":"54c69859b929715017000001",
          "quantity":"1",
          "unitPrice":"22.22",
