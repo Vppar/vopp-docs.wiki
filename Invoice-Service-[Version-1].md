@@ -8,7 +8,7 @@ POST: [http://testlink.vopp.com.br/api/v1/invoices?token=4aaa2fc2ab9e97757db28](
 ```javascript
 Request:
 {
-	"invoice": "0081845",
+	"invoiceId": "0081845",
 	"installment": "A",
 	"emissionDate": "06052015",
 	"dueDate": "07052015",
@@ -30,7 +30,7 @@ PUT: [http://testlink.vopp.com.br/api/v1/invoices/id?token=4aaa2fc2ab9e97757db28
 ```javascript
 Request:
 {
-	"invoice": "0081845",
+	"invoiceId": "0081845",
 	"installment": "A",
 	"emissionDate": "06052015",
 	"dueDate": "07052015",
@@ -61,7 +61,7 @@ GET: [http://testlink.vopp.com.br/api/v1/invoices/id?token=4aaa2fc2ab9e97757db28
 ```javascript
 Response (HTTP 200):
 [{
-	"invoice": "0081845",
+	"invoiceId": "0081845",
 	"installment": "A",
 	"emissionDate": "06052015",
 	"dueDate": "07052015",
