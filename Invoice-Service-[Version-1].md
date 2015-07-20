@@ -1,4 +1,4 @@
-This service should be used to create, retrieve, update or delete a order.
+This service should be used to create, retrieve, update or delete a invoice.
 
 P.S.: You must add executeForDomain parameter when you are sending a token of a ROOT user.
 
@@ -47,7 +47,7 @@ Response (HTTP 200):
 ```
 
 ###Delete###
-DELETE: [http://testlink.vopp.com.br/api/v1/orders/id?token=4aaa2fc2ab9e97757db28](http://testlink.vopp.com.br/api/v1/orders/id?token=4aaa2fc2ab9e97757db28)
+DELETE: [http://testlink.vopp.com.br/api/v1/invoices/id?token=4aaa2fc2ab9e97757db28](http://testlink.vopp.com.br/api/v1/invoices/id?token=4aaa2fc2ab9e97757db28)
 
 ```javascript
 Response (HTTP 200):
