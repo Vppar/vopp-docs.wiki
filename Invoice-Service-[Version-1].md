@@ -12,8 +12,8 @@ Request:
 	"installment": "A",
 	"emissionDate": "06052015",
 	"dueDate": "07052015",
-	"totalOriginal": 7603.50,
-	"totalToReceive": 7603.50,
+	"totalOriginal": "7603.50",
+	"totalToReceive": "7603.50",
 	"customerId": "5538057d95b96ff69a22031b"
 }
 ```
@@ -34,8 +34,8 @@ Request:
 	"installment": "A",
 	"emissionDate": "06052015",
 	"dueDate": "07052015",
-	"totalOriginal": 7603.50,
-	"totalToReceive": 7603.50,
+	"totalOriginal": "7603.50",
+	"totalToReceive": "7603.50",
 	"customerId": "5538057d95b96ff69a22031b"
 }
 ```
@@ -65,8 +65,8 @@ Response (HTTP 200):
 	"installment": "A",
 	"emissionDate": "06052015",
 	"dueDate": "07052015",
-	"totalOriginal": 7603.50,
-	"totalToReceive": 7603.50,
+	"totalOriginal": "7603.50",
+	"totalToReceive": "7603.50",
 	"customerId": "5538057d95b96ff69a22031b"
 }]
 ```
