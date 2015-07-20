@@ -82,3 +82,4 @@ To complete a full process with API Services you need to follow these steps exac
 * [Supplier](Supplier Service [Version 1])
 * [Product](Product Service [Version 1])
 * [Order](Order Service [Version 1])
+* [Invoice](Invoice Service [Version 1])
